@@ -17,6 +17,7 @@ Overlaps with [Do-it-yourself biology](https://en.wikipedia.org/wiki/Do-it-yours
 ## Projects and Communities
 
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
+- [Folicle](https://folicle.app/) - Hair-growth tracking that turns aligned monthly scalp photos into a repeatable Hair Score, so you can measure whether a treatment is actually working.
 
 ## Books
 
