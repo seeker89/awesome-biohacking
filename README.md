@@ -17,6 +17,7 @@ Overlaps with [Do-it-yourself biology](https://en.wikipedia.org/wiki/Do-it-yours
 ## Projects and Communities
 
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
+- [Peptide Reconstitution Calculator](https://calc.peptidesdirect.io) - Open-source, dependency-free calculator with an interactive U-100 syringe that turns peptide mg and bacteriostatic water into units, volume, concentration, and doses per vial.
 
 ## Books
 
