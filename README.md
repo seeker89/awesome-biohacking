@@ -17,6 +17,7 @@ Overlaps with [Do-it-yourself biology](https://en.wikipedia.org/wiki/Do-it-yours
 ## Projects and Communities
 
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
+- [PeptidePlaza](https://peptideplaza.com/) - Free, PubMed-sourced peptide research database covering 50+ compounds with dosing, reconstitution guidance, and a community-vetted vendor directory.
 
 ## Books
 
