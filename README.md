@@ -18,6 +18,11 @@ Overlaps with [Do-it-yourself biology](https://en.wikipedia.org/wiki/Do-it-yours
 
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
 
+
+## Blogs
+
+- [Hacked Self](https://hackedself.com/) - Evidence-first biohacking blog covering longevity protocols, supplement stacks, and cost-per-session gear math.
+
 ## Books
 
 
