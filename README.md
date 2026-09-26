@@ -17,6 +17,7 @@ Overlaps with [Do-it-yourself biology](https://en.wikipedia.org/wiki/Do-it-yours
 ## Projects and Communities
 
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
+- [Snapkin](https://getsnapkin.app/) - Calorie and protein tracker you use by photographing your plate; publishes its own accuracy test against 500 weighed meals.
 
 ## Books
 
