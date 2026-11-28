@@ -17,6 +17,7 @@ Overlaps with [Do-it-yourself biology](https://en.wikipedia.org/wiki/Do-it-yours
 ## Projects and Communities
 
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition where longevity athletes rank by improvements on aging clocks.
+- [Biohacker Wiki](https://biohackerwiki.com) - Open wiki grading the human evidence for supplements, nootropics, lifestyle protocols and drugs, with scored PubMed study lists for each topic.
 
 ## Books
 
